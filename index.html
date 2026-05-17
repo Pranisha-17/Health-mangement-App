@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HealthSync Pro</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="header">
+
+            <div>
+                <h1>HealthSync Pro</h1>
+                <p>Advanced Smart Health Monitoring System</p>
+            </div>
+
+            <button onclick="toggleTheme()" class="theme-btn">
+                🌙 Toggle Theme
+            </button>
+
+        </div>
+
+        <div class="cards">
+
+            <!-- BMI -->
+
+            <div class="card">
+
+                <h2>BMI Calculator</h2>
+
+                <input type="number" id="height" placeholder="Height in cm">
+
+                <input type="number" id="weight" placeholder="Weight in kg">
+
+                <button onclick="calculateBMI()">
+                    Calculate BMI
+                </button>
+
+                <h3 id="bmiResult"></h3>
+
+                <p id="bmiStatus"></p>
+
+            </div>
+
+            <!-- Water -->
+
+            <div class="card">
+
+                <h2>Water Intake</h2>
+
+                <input type="number" id="water" placeholder="Glasses of water">
+
+                <button onclick="checkWater()">
+                    Track Water
+                </button>
+
+                <p id="waterResult"></p>
+
+            </div>
+
+            <!-- Steps -->
+
+            <div class="card">
+
+                <h2>Step Counter</h2>
+
+                <input type="number" id="steps" placeholder="Steps walked">
+
+                <button onclick="checkSteps()">
+                    Track Steps
+                </button>
+
+                <p id="stepResult"></p>
+
+            </div>
+
+            <!-- Heart Rate -->
+
+            <div class="card">
+
+                <h2>Heart Rate Checker</h2>
+
+                <input type="number" id="heart" placeholder="Heart Rate BPM">
+
+                <button onclick="checkHeartRate()">
+                    Check Heart Rate
+                </button>
+
+                <p id="heartResult"></p>
+
+            </div>
+
+        </div>
+
+        <!-- Chart -->
+
+        <div class="chart-card">
+
+            <h2>Health Dashboard</h2>
+
+            <canvas id="healthChart"></canvas>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
